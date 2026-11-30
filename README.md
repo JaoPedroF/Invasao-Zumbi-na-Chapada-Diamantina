@@ -13,8 +13,8 @@
 
 > Orientador: Murilo Boratto
 
-> Link do Play Unity: [(link)](https://play.unity.com/en/games/3d98c5bc-d03a-463d-8b25-e63c90a52e0c/invasao-zumbi-na-chapada-diamantina)
+> [Link do Play Unity](https://play.unity.com/en/games/3d98c5bc-d03a-463d-8b25-e63c90a52e0c/invasao-zumbi-na-chapada-diamantina)
 
-> Gameplay no Youtube: [(link)](https://youtu.be/cFz8vXxXf1o)
+>  [Gameplay no Youtube](https://youtu.be/cFz8vXxXf1o)
 
-> Música: Exanima OST - Beastly Calls [https://www.youtube.com/watch?v=kLEhUfaF-Gk]
+> [Música: Exanima OST - Beastly Calls](https://www.youtube.com/watch?v=kLEhUfaF-Gk)
